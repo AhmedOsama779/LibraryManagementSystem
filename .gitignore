@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+logs/
+appsettings.Local.json
+.idea/
+.vscode/
